@@ -13,7 +13,7 @@
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dhruvshah122002@gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-dhruvshah122002%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
 </a>
-<a href="https://www.linkedin.com/in/dhruv-shah" target="_blank">
+<a href="https://www.linkedin.com/in/dhruvshah2002/" target="_blank">
 <img src="https://img.shields.io/badge/LinkedIn-Dhruv%20Shah-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <img src="https://img.shields.io/badge/Location-Mumbai%20(MMR)%2C%20India-0a192f?style=flat-square&logo=googlemaps&logoColor=38bdf8" alt="Location" />
@@ -32,7 +32,7 @@ I'm a third-year B.Com student at the University of Mumbai focused on Data Analy
 
 🎓 Currently Completing: Data Analytics Certification (PW Skills)
 
-📫 Contact: Send me an Email on Gmail (dhruvshah122002@gmail.com) • LinkedIn Profile
+📫 Contact: Send me an Email on Gmail (dhruvshah122002@gmail.com) 
 
 🛠️ Tech Stack & Tools
 
